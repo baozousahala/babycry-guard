@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark / night theme tokens (babycry v2 flagship). Warm charcoal + warm white, no pure white. -->
+<resources>
+    <color name="baby_bg">#0F1116</color>
+    <color name="baby_surface">#191C24</color>
+    <color name="baby_surface_2">#21252E</color>
+    <color name="baby_surface_3">#2A2F39</color>
+    <color name="baby_on_surface">#E7E4DE</color>
+    <color name="baby_on_surface_dim">#A3A1A7</color>
+    <color name="baby_on_surface_faint">#6E6E76</color>
+    <color name="baby_primary">#8FB8D8</color>
+    <color name="baby_on_primary">#0F1B26</color>
+    <color name="baby_primary_soft">#2A4A5E</color>
+    <color name="baby_on_primary_soft">#C4DCEB</color>
+    <color name="baby_secondary">#BBA57E</color>
+    <color name="baby_attention">#E0A45C</color>
+    <color name="baby_attention_soft">#3A2E1E</color>
+    <color name="baby_success">#7FB89A</color>
+    <color name="baby_success_soft">#1E3427</color>
+    <color name="baby_danger">#D98B8B</color>
+    <color name="baby_danger_soft">#3A2321</color>
+    <color name="baby_outline">#34383F</color>
+    <color name="baby_outline_strong">#4A5058</color>
+
+    <!-- legacy aliases -->
+    <color name="baby_primary_dark">#2A4A5E</color>
+    <color name="baby_text">#E7E4DE</color>
+    <color name="baby_text_secondary">#A3A1A7</color>
+    <color name="baby_alert">#E0A45C</color>
+    <color name="baby_calm">#7FB89A</color>
+</resources>

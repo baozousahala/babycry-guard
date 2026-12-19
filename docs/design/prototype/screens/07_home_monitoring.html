@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>07 首页·监听中 · 小夜灯（哭声日记）v2</title>
+<link rel="stylesheet" href="../assets/design.css">
+</head>
+<body class="stage">
+  <div class="phone"><div class="phone-screen">
+    <div class="statusbar">
+      <span class="sb-time">03:28</span>
+      <span class="sb-icons"><i data-icon="signal"></i><i data-icon="wifi"></i><i data-icon="battery"></i></span>
+    </div>
+
+    <div class="screen-body">
+      <div class="appbar" style="padding-top:10px">
+        <div><div class="title">晚上好，小满</div><div class="sub">8 个月 · 今晚已记录 1 次</div></div>
+        <span class="spacer"></span>
+        <i class="icon-btn" data-icon="bell"></i>
+      </div>
+
+      <div class="status-card st-monitoring" style="margin-top:8px">
+        <div class="st-top">
+          <div class="st-ic"><i data-icon="mic"></i></div>
+          <div>
+            <div class="st-title" style="display:flex;align-items:center;gap:8px"><span class="dot live"></span>正在监听</div>
+            <div class="st-sub muted">已持续 5 小时 14 分 · 全程本机处理</div>
+          </div>
+        </div>
+        <div class="st-body">
+          <div class="meter">
+            <div class="m-label"><span>环境音量</span><span class="num">低</span></div>
+            <div class="m-track"><div class="m-fill ok" style="width:12%"></div></div>
+          </div>
+          <div class="meter">
+            <div class="m-label"><span>「在哭」置信度</span><span class="num">8%</span></div>
+            <div class="m-track"><div class="m-fill" style="width:8%"></div></div>
+          </div>
+          <div class="caption" style="margin-top:12px">锁屏后若系统暂停麦克风，App 会第一时间提示你。</div>
+          <button class="btn btn-outline btn-block" style="margin-top:14px">停止监听</button>
+        </div>
+      </div>
+
+      <div class="section-title">今晚</div>
+      <div class="event">
+        <div class="ev-head"><span class="ev-time">01:12</span><span class="ev-dur">2 分 40 秒</span></div>
+        <div class="ev-meta"><span class="pill auto">自动检测</span> <span class="pill confirmed">已确认</span></div>
+        <div class="ev-causes"><span class="chip" style="pointer-events:none"><span class="em">🍼</span>饿</span><span class="chip" style="pointer-events:none"><span class="em">🤱</span>喂奶 → 3 分钟内平静</span></div>
+      </div>
+    </div>
+
+    <div class="bottomnav">
+      <div class="nav-item on"><div class="nav-pill"><i data-icon="home"></i></div>首页</div>
+      <div class="nav-item"><div class="nav-pill"><i data-icon="timeline"></i></div>时间线</div>
+      <div class="nav-item"><div class="nav-pill"><i data-icon="review"></i></div>回顾</div>
+      <div class="nav-item"><div class="nav-pill"><i data-icon="settings"></i></div>设置</div>
+    </div>
+  </div></div>
+
+  <p class="stage-note"><b>07 · 首页·监听中</b> —— 呼吸点 + 双仪表只给「环境音量」与「在哭置信度」，不给原因。音量/置信度是实时可视化，夜间保持低亮度。</p>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light theme tokens (babycry v2 "夜灯"). Attention (amber) is the only alert color. -->
+<resources>
+    <color name="baby_bg">#F6F4F0</color>
+    <color name="baby_surface">#FFFFFF</color>
+    <color name="baby_surface_2">#F0EDE7</color>
+    <color name="baby_surface_3">#E9E5DD</color>
+    <color name="baby_on_surface">#2B2A27</color>
+    <color name="baby_on_surface_dim">#6F6A62</color>
+    <color name="baby_on_surface_faint">#9B968C</color>
+    <color name="baby_primary">#3E6C8F</color>
+    <color name="baby_on_primary">#FFFFFF</color>
+    <color name="baby_primary_soft">#D8E7F2</color>
+    <color name="baby_on_primary_soft">#173A4F</color>
+    <color name="baby_secondary">#8A7A5C</color>
+    <color name="baby_attention">#C47F2A</color>
+    <color name="baby_attention_soft">#F6E4C8</color>
+    <color name="baby_success">#4E8F6B</color>
+    <color name="baby_success_soft">#DCEADF</color>
+    <color name="baby_danger">#B85C56</color>
+    <color name="baby_danger_soft">#F4DEDB</color>
+    <color name="baby_outline">#DAD4CA</color>
+    <color name="baby_outline_strong">#B9B2A6</color>
+
+    <!-- legacy aliases kept so old code references still resolve -->
+    <color name="baby_primary_dark">#2E526E</color>
+    <color name="baby_text">#2B2A27</color>
+    <color name="baby_text_secondary">#6F6A62</color>
+    <color name="baby_alert">#C47F2A</color>
+    <color name="baby_calm">#4E8F6B</color>
+</resources>

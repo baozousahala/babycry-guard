@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小夜灯·哭声日记</string>
+
+    <!-- onboarding -->
+    <string name="onboarding_title">开始之前</string>
+    <string name="onboarding_disclaimer">本应用只做「哭声检测」与「事件记录」，不筛查、不诊断、不治疗任何疾病，也不推断哭闹原因。如宝宝持续剧烈哭闹、发热、呕吐、精神差或呼吸异常，请及时就医。</string>
+    <string name="onboarding_guardian">我是宝宝的监护人或受监护人授权的照护者，并同意仅为照护目的使用本应用。</string>
+    <string name="onboarding_privacy_title">儿童个人信息处理规则</string>
+    <string name="onboarding_privacy_body">原始音频只在设备本地处理，不会上传、不会发送给任何第三方。应用保存的只有事件时间、检测置信度与您手动填写的内容。您可以随时在「设置」中撤回同意并删除全部数据。</string>
+    <string name="onboarding_mic_title">麦克风权限</string>
+    <string name="onboarding_mic_body">实时检测需要在宝宝睡着时持续使用麦克风。您可以拒绝，拒绝后进入「仅手动记录」模式，其余功能照常可用。</string>
+    <string name="btn_next">下一步</string>
+    <string name="btn_agree">同意并继续</string>
+    <string name="btn_refuse">拒绝，仅手动记录</string>
+    <string name="btn_grant_mic">授予麦克风权限</string>
+
+    <!-- welcome (v2) -->
+    <string name="welcome_title">小夜灯</string>
+    <string name="welcome_subtitle">记录宝宝的哭声和安抚过程，帮你慢慢看清规律，安心每一夜</string>
+    <string name="welcome_value1">只做一件事：检测「在哭 / 没在哭」，并自动记下时间、时长和响度</string>
+    <string name="welcome_value2">宝宝为什么哭，只由你记录——我们不推断、不猜</string>
+    <string name="welcome_value3">全部在本机运行，原始音频不上传、不落盘</string>
+    <string name="welcome_disclaimer">本工具是育儿记录工具，不做医疗诊断，不筛查、不评估疾病或疼痛。如宝宝持续剧烈哭闹、发热、呕吐、精神差、呼吸异常，请及时就医</string>
+    <string name="welcome_start">开始使用</string>
+    <string name="guardian_title">监护人确认</string>
+    <string name="guardian_hint">这一确认仅用于合规授权，不会上传、不用于任何其他目的。你可以随时在「设置 → 数据与隐私」撤回</string>
+    <string name="privacy_title2">儿童个人信息处理规则 · 隐私政策</string>
+    <string name="privacy_sep">本页单独呈现，不与任何其他条款捆绑</string>
+    <string name="btn_disagree">不同意</string>
+
+    <!-- mic (v2) -->
+    <string name="mic_title">需要麦克风权限</string>
+    <string name="mic_explain">用于在你主动开启监听时判断「在哭 / 没在哭」</string>
+    <string name="mic_point1">只在监听时使用——监听关闭时不占用麦克风</string>
+    <string name="mic_point2">音频只在本机处理——内存缓冲，不上传、不落盘</string>
+    <string name="mic_point3">拒绝也可以——进入「仅手动记录」模式，其余功能照常</string>
+    <string name="mic_bg_note">夜间持续监听依赖系统后台能力。不同手机（尤其 Android 10+ 机型的省电策略）可能在锁屏或省电后暂停麦克风，我们会在设置中引导你完成必要配置</string>
+    <string name="btn_allow_mic">允许监听</string>
+    <string name="btn_refuse_mic">拒绝，仅手动记录</string>
+
+    <!-- profile -->
+    <string name="profile_title">宝宝档案</string>
+    <string name="profile_nickname">昵称</string>
+    <string name="profile_birth">出生日期</string>
+    <string name="profile_sex">性别</string>
+    <string name="profile_gestation">胎龄（周，选填）</string>
+    <string name="sex_male">男</string>
+    <string name="sex_female">女</string>
+    <string name="sex_unspecified">不填写</string>
+    <string name="btn_done">完成</string>
+
+    <!-- main / monitoring (v2) -->
+    <string name="monitor_start">开始监听</string>
+    <string name="monitor_stop">停止监听</string>
+    <string name="monitor_not_crying">没在哭</string>
+    <string name="monitor_crying">在哭</string>
+    <string name="monitor_confidence">检测置信度</string>
+    <string name="monitor_processed">已处理时长</string>
+    <string name="monitor_manual_mode">仅手动记录（未授权麦克风）</string>
+    <string name="recent_events">最近事件</string>
+    <string name="no_events">还没有事件</string>
+    <string name="btn_view_events">事件列表</string>
+    <string name="btn_manual_record">手动记录</string>
+    <string name="btn_settings">设置</string>
+
+    <string name="home_ready_title">准备就绪</string>
+    <string name="home_ready_sub">未在监听 · 睡前开启，整夜安心</string>
+    <string name="home_start">开始夜间监听</string>
+    <string name="home_manual">手动记录一次哭</string>
+    <string name="home_monitoring_title">正在监听</string>
+    <string name="home_monitoring_sub">全程本机处理</string>
+    <string name="home_volume">环境音量</string>
+    <string name="home_conf">「在哭」置信度</string>
+    <string name="home_crying_title">检测到哭声</string>
+    <string name="home_crying_sub">已持续 %1$d 秒</string>
+    <string name="home_crying_hint">去看看吧。回来可以记下发生了什么，也可以标记「不是哭声」</string>
+    <string name="home_ack">我知道了</string>
+    <string name="home_not_cry">这不是哭声</string>
+
+    <!-- bottom nav -->
+    <string name="nav_home">首页</string>
+    <string name="nav_timeline">时间线</string>
+    <string name="nav_review">回顾</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- timeline -->
+    <string name="timeline_title">时间线</string>
+    <string name="timeline_filter_all">全部</string>
+    <string name="timeline_filter_auto">自动</string>
+    <string name="timeline_filter_manual">手动</string>
+    <string name="event_source_auto">自动检测</string>
+    <string name="event_source_manual">手动记录</string>
+    <string name="event_status_candidate">待标注</string>
+    <string name="event_status_confirmed">已确认</string>
+    <string name="event_status_dismissed">不是哭声</string>
+    <string name="event_confidence">置信度</string>
+    <string name="event_duration">时长</string>
+    <string name="btn_confirm">确认是哭声</string>
+    <string name="btn_dismiss">不是哭声</string>
+    <string name="btn_backfill_reason">补记原因</string>
+
+    <!-- event detail (v2) -->
+    <string name="detail_title">事件详情</string>
+    <string name="detail_started">开始时间</string>
+    <string name="detail_duration">持续时长</string>
+    <string name="detail_source">来源</string>
+    <string name="detail_status">状态</string>
+    <string name="detail_loudness">响度（相对，非校准）</string>
+    <string name="detail_cause_label">你记录的原因（非诊断） · 来自你的记录</string>
+    <string name="detail_actions_label">你做了什么</string>
+    <string name="detail_edit">补记 / 编辑</string>
+    <string name="detail_mark_dismissed">这不是哭声</string>
+    <string name="detail_mark_confirmed">确认是哭声</string>
+    <string name="detail_no_cause">尚未记录原因</string>
+    <string name="detail_no_action">尚未记录安抚动作</string>
+
+    <!-- manual record / quick card (v2) -->
+    <string name="manual_title">记录这次哭</string>
+    <string name="manual_question">当时是哭声吗？</string>
+    <string name="manual_yes">是，哭声</string>
+    <string name="manual_no">不是，误报</string>
+    <string name="manual_state">当时宝宝在做什么？（可选）</string>
+    <string name="manual_reason">你猜是什么原因？（选填，你自己记录）</string>
+    <string name="manual_reason_note">原因来自你自己的记录，可能不准确。本工具不推断原因，也不做任何医疗判断</string>
+    <string name="manual_action">你做了什么？（可多选）</string>
+    <string name="manual_outcome">结果？</string>
+    <string name="manual_calm_min">平静用时（分钟，可选）</string>
+    <string name="btn_save">保存记录</string>
+
+    <!-- reasons (parent-entered only; Chinese kept for data compatibility) -->
+    <string name="reason_hunger">饿了</string>
+    <string name="reason_diaper">换尿布</string>
+    <string name="reason_sleepy">困了</string>
+    <string name="reason_gas">胀气</string>
+    <string name="reason_discomfort">不舒服</string>
+    <string name="reason_attention">要抱抱</string>
+    <string name="reason_other">其他</string>
+    <string name="reason_unknown">不清楚</string>
+
+    <!-- actions -->
+    <string name="action_feed">喂奶</string>
+    <string name="action_diaper">换尿布</string>
+    <string name="action_burp">拍嗝</string>
+    <string name="action_rock">抱哄</string>
+    <string name="action_check_temp">检查冷热/体温</string>
+    <string name="action_other">其他</string>
+    <string name="action_sleep">入睡</string>
+    <string name="action_wake">醒来</string>
+
+    <!-- outcomes -->
+    <string name="outcome_calm_3min">3 分钟内平静</string>
+    <string name="outcome_calm_10min">10 分钟内平静</string>
+    <string name="outcome_still_crying">仍哭</string>
+    <string name="outcome_unknown">未观察</string>
+
+    <!-- checklist (v2 rules) -->
+    <string name="checklist_title">供你核对的检查清单</string>
+    <string name="checklist_sub">按你记录的时间生成，供你核对，不是对哭声的判断</string>
+    <string name="checklist_src_pill">来自你的记录</string>
+    <string name="checklist_feed">看看是否需要喂奶</string>
+    <string name="checklist_diaper">检查尿布</string>
+    <string name="checklist_sleep">安抚一下 / 看看是否困了</string>
+    <string name="checklist_fact_fmt">近 1 小时哭闹 %1$d 次 · 近 24 小时 %2$d 次</string>
+    <string name="checklist_disclaimer">以上事项按你记录的时间生成，供你核对，不是对哭声的判断，也不是医学建议。如宝宝持续剧烈哭闹、发热、呕吐、精神差、呼吸异常，请及时就医</string>
+    <string name="checklist_empty_title">先记下关键时间</string>
+    <string name="checklist_empty_body">先记录上次喂奶 / 换尿布时间，之后就可以按你的记录生成核对清单。我们不猜、不做判断</string>
+    <string name="checklist_one_feed">记录上次喂奶</string>
+    <string name="checklist_one_diaper">记录上次换尿布</string>
+    <string name="checklist_one_sleep">记录入睡 / 醒来</string>
+    <string name="checklist_off_title">提示清单已关闭</string>
+    <string name="checklist_off_body">开启后，查看事件时按你记录的时间生成核对清单（仅使用本地记录，不上传）</string>
+    <string name="checklist_off_action">去设置开启</string>
+    <string name="quick_hint_prefix">供你核对：</string>
+    <string name="quick_hint_suffix">按你的记录，不是判断</string>
+
+    <!-- review -->
+    <string name="review_title">回顾</string>
+    <string name="review_range_7">近 7 天</string>
+    <string name="review_range_30">近 30 天</string>
+    <string name="review_count">哭闹次数</string>
+    <string name="review_duration">总时长</string>
+    <string name="review_night">夜间次数</string>
+    <string name="review_avg_calm">平均安抚用时</string>
+    <string name="review_by_hour">24 小时分布</string>
+    <string name="review_patterns">规律提示</string>
+    <string name="review_patterns_degraded">记录还太少（不足 10 次），继续记录才能看到规律。当前只展示原始计数</string>
+    <string name="review_patterns_decl">以上只是你自己记录的描述性统计，不是原因判断，也不是医疗结论</string>
+    <string name="review_empty_title">记录还太少</string>
+    <string name="review_empty_body">继续记录（至少 10 次）才能看到规律。当前只展示次数与时长，不做任何关联或判断</string>
+
+    <!-- settings (v2) -->
+    <string name="settings_title">设置</string>
+    <string name="settings_threshold">记录阈值 · 越低越灵敏、误报越多 · 默认 0.80</string>
+    <string name="settings_min_duration">最短持续时长（秒）</string>
+    <string name="settings_cooldown">冷却时间（秒）</string>
+    <string name="settings_threshold_hint">默认 0.80</string>
+    <string name="settings_min_duration_hint">默认 3.0 秒</string>
+    <string name="settings_cooldown_hint">默认 5.0 秒</string>
+    <string name="settings_defaults_note">以上为默认参数。1 秒最短时长仅用于实验对照，不建议作为默认。</string>
+    <string name="settings_notify">检测到哭声时提醒</string>
+    <string name="settings_notify_sub">默认开启；安静时段只记录、不响铃</string>
+    <string name="settings_quiet">安静时段</string>
+    <string name="settings_quiet_sub">此期间只记录、不响铃</string>
+    <string name="settings_retention">保留期限</string>
+    <string name="settings_retention_sub">超期自动删除 · 90 天</string>
+    <string name="settings_save_clips">保存音频片段 · 仅本机私有目录，默认关闭</string>
+    <string name="settings_save_clips_p1">此功能将在后续版本提供</string>
+    <string name="settings_personalize">基于我的标注微调阈值 · 只在本机生效</string>
+    <string name="settings_personalize_desc">根据你确认的哭声与误报标注，在本机微调检测阈值，不上传</string>
+    <string name="settings_context_hints">规则 / 上下文辅助提示</string>
+    <string name="settings_context_hints_sub">查看事件时，按你记录的时间生成核对清单</string>
+    <string name="settings_context_hints_desc">仅使用本地记录（喂奶 / 换尿布 / 睡眠时间与哭闹次数），不上传、不推断原因</string>
+    <string name="settings_threshold_ref" formatted="false">实测参考（8 小时留出夜间素材，最短 3 秒）：0.80 → 召回约 70.8%、观测误报 0 次；0.70 → 约 75%、约 1–2 次；0.50 → 约 75%、约 7 次。降阈值只增误报，故默认保留 0.80</string>
+    <string name="settings_theme">外观</string>
+    <string name="settings_theme_dark">夜间（暗色）</string>
+    <string name="settings_theme_light">日间（亮色）</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_advanced_note">多宝宝 / 多照护人 / 云同步：本版本不做。数据只留在本机</string>
+    <string name="settings_delete_all">删除全部数据</string>
+    <string name="settings_export_note">本应用不联网、不上传、无账号。原始音频始终留在设备本地。</string>
+
+    <!-- data & privacy (v2) -->
+    <string name="privacy_data_title">数据与隐私</string>
+    <string name="privacy_banner">原始音频只在内存缓冲中用于实时检测，不上传、不落盘。不接广告或行为追踪 SDK，无账号、无需网络</string>
+    <string name="privacy_context_card_title">上下文辅助提示</string>
+    <string name="privacy_context_card_body">核对清单只使用你本机记录的时间（喂奶 / 换尿布 / 睡眠）与哭闹次数；不上传、不做原因判断。删除记录后，相关提示随之消失</string>
+    <string name="privacy_export">导出记录 · 生成本机 JSON 文件</string>
+    <string name="privacy_clear">清空事件记录 · 保留宝宝档案与设置</string>
+    <string name="privacy_delete">删除全部数据 · 不可恢复</string>
+    <string name="privacy_withdraw">撤回监护人同意 · 停止处理并删除对应数据</string>
+    <string name="privacy_consent_records">同意记录</string>
+    <string name="privacy_exported">已导出（路径见日志 / 应用私有目录）</string>
+    <string name="privacy_double_confirm">再次点击确认</string>
+
+    <!-- about / help (v2) -->
+    <string name="about_title">关于与帮助</string>
+    <string name="about_model">模型只输出「在哭 / 没在哭」+ 置信度</string>
+    <string name="about_faq1">锁屏后还会监听吗？——取决于系统后台策略，需完成配置</string>
+    <string name="about_faq2">为什么会提示省电优化？——省电模式可能暂停麦克风</string>
+    <string name="about_faq3">为什么不告诉我宝宝为什么哭？——原因应由你判断，我们不推断</string>
+    <string name="about_faq4">没网能用吗？——全部本地运行，飞行模式也能用</string>
+    <string name="about_version">版本</string>
+
+    <!-- anomaly / empty states (v2) -->
+    <string name="empty_timeline_title">还没有记录</string>
+    <string name="empty_timeline_body">开启夜间监听，或手动记下第一次哭。慢慢来，规律会一点点浮现</string>
+    <string name="error_title">出了点小问题</string>
+    <string name="error_body">请稍后重试。你的记录已保存在本机，不会丢失</string>
+    <string name="perm_revoked">监听已暂停：麦克风权限被收回。系统或应用商店可能移除了麦克风授权。恢复前你仍可手动记录</string>
+    <string name="service_killed">昨晚的监听在系统层被终止。多为省电策略或内存回收导致，不影响已记录的事件</string>
+    <string name="battery_opt">建议关闭「省电优化」对 App 的限制。否则锁屏一段时间后，监听可能被暂停</string>
+    <string name="offline_ok">离线可用。检测、记录、统计全部在本机运行，飞行模式下照常工作</string>
+
+    <!-- service / notifications -->
+    <string name="notif_channel_name">哭声提醒</string>
+    <string name="notif_channel_desc">检测到哭声时提醒（安静时段不响）</string>
+    <string name="notif_title">正在监听</string>
+    <string name="notif_text">哭声检测运行中（在哭 / 没在哭）</string>
+    <string name="notif_cry_title">小夜灯 · 检测到哭声</string>
+    <string name="notif_cry_text">已持续 %1$d 秒。轻点查看或补记安抚过程</string>
+</resources>

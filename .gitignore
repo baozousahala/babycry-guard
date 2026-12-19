@@ -1,0 +1,55 @@
+# 签名证书与密钥（绝不入库）
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+local.properties
+google-services.json
+
+# 构建产物与二进制安装包
+build/
+.gradle/
+.cxx/
+.kotlin/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+
+# IDE / 编辑器
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与调试抓包
+*.log
+power_test_*.csv
+power_test_*.txt
+
+# 原始音频 / 录音样本（绝不入库）
+*.wav
+*.pcm
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.flac
+
+# Python 本地辅助环境（如自行创建）
+.venv/
+__pycache__/
+*.pyc

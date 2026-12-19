@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>11 时间线 · 小夜灯（哭声日记）v2</title>
+<link rel="stylesheet" href="../assets/design.css">
+</head>
+<body class="stage">
+  <div class="phone"><div class="phone-screen">
+    <div class="statusbar">
+      <span class="sb-time">22:45</span>
+      <span class="sb-icons"><i data-icon="signal"></i><i data-icon="wifi"></i><i data-icon="battery"></i></span>
+    </div>
+
+    <div class="screen-body">
+      <div class="appbar" style="padding-top:10px">
+        <div class="title">时间线</div>
+        <span class="spacer"></span>
+        <i class="icon-btn" data-icon="calendar"></i>
+      </div>
+
+      <div class="seg" style="margin-top:8px">
+        <div class="seg-item on">全部</div>
+        <div class="seg-item">自动</div>
+        <div class="seg-item">手动</div>
+      </div>
+
+      <div class="section-title">今天 · 12 月 16 日</div>
+      <div class="event">
+        <div class="ev-head"><span class="ev-time">22:41</span><span class="ev-dur">1 分 20 秒</span></div>
+        <div class="ev-meta"><span class="pill auto">自动检测</span> <span class="pill confirmed">已确认</span></div>
+        <div class="ev-causes"><span class="chip" style="pointer-events:none"><span class="em">🍼</span>饿</span><span class="chip" style="pointer-events:none"><span class="em">💤</span>困</span></div>
+      </div>
+      <div class="event">
+        <div class="ev-head"><span class="ev-time">20:32</span><span class="ev-dur">1 分 05 秒</span></div>
+        <div class="ev-meta"><span class="pill auto">自动检测</span> <span class="pill pending">待标注</span></div>
+      </div>
+      <div class="event">
+        <div class="ev-head"><span class="ev-time">18:47</span><span class="ev-dur">32 秒</span></div>
+        <div class="ev-meta"><span class="pill manual">手动记录</span> <span class="pill confirmed">已确认</span></div>
+        <div class="ev-causes"><span class="chip" style="pointer-events:none"><span class="em">💤</span>困</span><span class="chip" style="pointer-events:none"><span class="em">🤱</span>要抱</span></div>
+      </div>
+
+      <div class="section-title">昨天 · 12 月 15 日</div>
+      <div class="event">
+        <div class="ev-head"><span class="ev-time">23:05</span><span class="ev-dur">45 秒</span></div>
+        <div class="ev-meta"><span class="pill auto">自动检测</span> <span class="pill dismissed">已标记不是哭声</span></div>
+      </div>
+      <div class="event">
+        <div class="ev-head"><span class="ev-time">21:18</span><span class="ev-dur">3 分 12 秒</span></div>
+        <div class="ev-meta"><span class="pill auto">自动检测</span> <span class="pill confirmed">已确认</span></div>
+        <div class="ev-causes"><span class="chip" style="pointer-events:none"><span class="em">🧷</span>尿布</span></div>
+      </div>
+
+      <button class="btn btn-ghost btn-block" style="margin-top:12px">加载更早</button>
+    </div>
+
+    <div class="bottomnav">
+      <div class="nav-item"><div class="nav-pill"><i data-icon="home"></i></div>首页</div>
+      <div class="nav-item on"><div class="nav-pill"><i data-icon="timeline"></i></div>时间线</div>
+      <div class="nav-item"><div class="nav-pill"><i data-icon="review"></i></div>回顾</div>
+      <div class="nav-item"><div class="nav-pill"><i data-icon="settings"></i></div>设置</div>
+    </div>
+  </div></div>
+
+  <p class="stage-note"><b>11 · 时间线</b> —— 按日分组 + 全部/自动/手动过滤；待标注、已确认、误报三种状态用文字 + 颜色双重区分（色盲友好）。</p>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

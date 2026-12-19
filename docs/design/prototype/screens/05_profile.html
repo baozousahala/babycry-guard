@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>05 宝宝档案 · 小夜灯（哭声日记）v2</title>
+<link rel="stylesheet" href="../assets/design.css">
+</head>
+<body class="stage">
+  <div class="phone"><div class="phone-screen">
+    <div class="statusbar">
+      <span class="sb-time">22:16</span>
+      <span class="sb-icons"><i data-icon="signal"></i><i data-icon="wifi"></i><i data-icon="battery"></i></span>
+    </div>
+
+    <div class="screen-body" style="display:flex;flex-direction:column">
+      <div class="appbar"><i class="icon-btn" data-icon="back"></i><span class="spacer"></span><span class="caption">4 / 4</span></div>
+
+      <div style="flex:1">
+        <div class="h1" style="margin:8px 0 4px">宝宝的小档案</div>
+        <div class="body" style="color:var(--on-surface-dim)">只填必要信息，用于计算月龄和统计。</div>
+
+        <div class="field">
+          <label>昵称（必填）</label>
+          <input class="input" placeholder="例如：小满" value="小满">
+          <div class="hint">不需要真名，用于界面称呼。</div>
+        </div>
+
+        <div class="field">
+          <label>出生日期（必填）</label>
+          <input class="input" type="date" value="2026-04-18">
+        </div>
+
+        <div class="field">
+          <label>性别（选填）</label>
+          <div class="chip-grid" style="margin-top:0">
+            <div class="chip" data-toggle="chip">男</div>
+            <div class="chip on" data-toggle="chip">女</div>
+            <div class="chip" data-toggle="chip">不填</div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>胎龄周数（选填）</label>
+          <input class="input" type="number" placeholder="例如 38" min="20" max="45" style="width:50%">
+          <div class="hint">早产宝宝可填写，用于校正月龄。</div>
+        </div>
+      </div>
+
+      <div class="dock" style="position:static;margin-top:16px">
+        <button class="btn btn-primary btn-lg btn-block">完成</button>
+      </div>
+    </div>
+  </div></div>
+
+  <p class="stage-note"><b>05 · 宝宝档案</b> —— 只收集必要字段；昵称/出生日期必填，性别/胎龄选填。不强制真名。</p>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

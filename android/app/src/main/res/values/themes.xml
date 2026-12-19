@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BabyCry" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/baby_primary</item>
+        <item name="colorPrimaryVariant">@color/baby_primary_dark</item>
+        <item name="colorOnPrimary">@color/baby_on_primary</item>
+        <item name="colorSecondary">@color/baby_secondary</item>
+        <item name="colorSecondaryVariant">@color/baby_secondary</item>
+        <item name="colorOnSecondary">@color/baby_on_surface</item>
+        <item name="android:colorBackground">@color/baby_bg</item>
+        <item name="colorSurface">@color/baby_surface</item>
+        <item name="colorOnSurface">@color/baby_on_surface</item>
+        <item name="colorError">@color/baby_danger</item>
+        <item name="android:textColorPrimary">@color/baby_on_surface</item>
+        <item name="android:textColorSecondary">@color/baby_on_surface_dim</item>
+        <item name="android:statusBarColor">@color/baby_bg</item>
+        <item name="android:navigationBarColor">@color/baby_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/baby_bg</item>
+    </style>
+</resources>

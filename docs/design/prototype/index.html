@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小夜灯（哭声日记）· 设计 v2 原型图廊</title>
+<link rel="stylesheet" href="assets/design.css">
+<style>
+  .gal{display:flex;min-height:100vh;background:var(--bg)}
+  .gal-side{
+    width:340px;flex:0 0 auto;border-right:1px solid var(--outline);
+    background:var(--surface);display:flex;flex-direction:column;
+    position:sticky;top:0;height:100vh;overflow-y:auto;
+  }
+  .gal-side .head{padding:20px 20px 14px;border-bottom:1px solid var(--outline)}
+  .gal-side .head .t{font-size:18px;font-weight:700;line-height:1.3}
+  .gal-side .head .s{font-size:12px;color:var(--on-surface-dim);margin-top:4px;line-height:1.5}
+  .gal-list{flex:1;padding:10px}
+  .gal-item{
+    display:flex;gap:12px;align-items:flex-start;padding:12px;
+    border-radius:var(--r-md);cursor:pointer;border:1px solid transparent;
+    margin-bottom:4px;transition:background .15s ease,border-color .15s ease;
+  }
+  .gal-item:hover{background:var(--surface-2)}
+  .gal-item.on{background:var(--primary-soft);border-color:var(--primary)}
+  .gal-item .num{
+    width:28px;height:28px;border-radius:8px;flex:0 0 auto;
+    background:var(--surface-2);color:var(--on-surface-dim);
+    display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;
+  }
+  .gal-item.on .num{background:var(--primary);color:var(--on-primary)}
+  .gal-item .it{flex:1;min-width:0}
+  .gal-item .it .t{font-size:14px;font-weight:600}
+  .gal-item .it .d{font-size:12px;color:var(--on-surface-dim);line-height:1.5;margin-top:2px}
+  .gal-main{
+    flex:1;display:flex;flex-direction:column;align-items:center;
+    padding:24px 24px 40px;gap:14px;min-width:0;
+  }
+  .gal-main .mbar{width:100%;max-width:560px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .gal-main .mbar .title{font-size:16px;font-weight:700;flex:1;min-width:200px}
+  .gal-main .mbar .title small{display:block;font-size:12px;font-weight:400;color:var(--on-surface-dim);margin-top:2px}
+  .gal-stage{display:flex;align-items:center;justify-content:center;flex:1;width:100%}
+  .gal-frame{position:relative;transform-origin:top center}
+  .gal-frame iframe{
+    width:520px;height:1000px;border:none;background:transparent;
+  }
+  .gal-nav{display:flex;gap:10px;align-items:center}
+  .gal-nav .btn{min-height:44px}
+  .gal-foot{font-size:12px;color:var(--on-surface-faint);text-align:center;max-width:560px;line-height:1.6}
+  @media (max-width:860px){
+    .gal{flex-direction:column}
+    .gal-side{width:100%;height:auto;position:static;border-right:none;border-bottom:1px solid var(--outline);max-height:44vh}
+    .gal-main{padding:16px}
+  }
+</style>
+</head>
+<body>
+  <div class="gal">
+    <aside class="gal-side">
+      <div class="head">
+        <div class="t">小夜灯 · 哭声日记<br>设计 v2 原型图廊</div>
+        <div class="s">20 个高保真页面 / 状态 · 亮暗双主题。点击左侧切换，右上角按钮切换夜间/白天。底部数字为页面编号。</div>
+      </div>
+      <div class="gal-list" id="list"></div>
+    </aside>
+
+    <main class="gal-main">
+      <div class="mbar">
+        <div class="title" id="mtitle">—</div>
+        <div class="gal-nav">
+          <button class="btn btn-outline" id="prev">‹ 上一页</button>
+          <button class="btn btn-outline" id="next">下一页 ›</button>
+          <button class="btn btn-tonal" id="open">独立打开</button>
+        </div>
+      </div>
+
+      <div class="gal-stage">
+        <div class="gal-frame" id="frame"><iframe id="viewer" title="界面预览"></iframe></div>
+      </div>
+
+      <div class="gal-foot" id="mdesc">—</div>
+    </main>
+  </div>
+
+  <script src="assets/app.js"></script>
+  <script>
+    var SCREENS = [
+      {f:"01_welcome.html", t:"01 · 欢迎与价值说明", d:"首屏即传递「记录而非诊断」定位，非医疗声明首屏可见。", tags:"首次启动 · 价值"},
+      {f:"02_guardian.html", t:"02 · 监护人确认", d:"强制步骤，默认不勾选；合规红线之一。", tags:"合规 · 强制"},
+      {f:"03_privacy.html", t:"03 · 隐私与儿童信息处理规则", d:"单独同意页，同意/不同意并列。", tags:"合规 · 单独同意"},
+      {f:"04_mic.html", t:"04 · 麦克风权限引导", d:"先解释用途再授权；拒绝路径可选。", tags:"权限 · 引导"},
+      {f:"05_profile.html", t:"05 · 宝宝档案", d:"只收集必要字段，不强制真名。", tags:"档案 · 最小收集"},
+      {f:"06_home_idle.html", t:"06 · 首页 · 待机（夜间）", d:"主操作拇指可达；深色+暖白降低眩光。", tags:"夜间 · 主操作"},
+      {f:"07_home_monitoring.html", t:"07 · 首页 · 监听中", d:"呼吸点+音量/置信度双仪表，不给原因。", tags:"实时 · 监听"},
+      {f:"08_home_cry.html", t:"08 · 检测到哭声", d:"琥珀色唯一注意色；通知示例同步给出。", tags:"提醒 · 事件"},
+      {f:"09_event_detail.html", t:"09 · 事件详情", d:"完整字段可追溯，原因明确标注来源。", tags:"详情 · 追溯"},
+      {f:"10_quick_card.html", t:"10 · 速记卡（底部弹层）", d:"原因 chips 均父母自选，非模型推断。", tags:"记录 · 闭环"},
+      {f:"11_timeline.html", t:"11 · 时间线", d:"按日分组+过滤；状态文字+颜色双区分。", tags:"列表 · 状态"},
+      {f:"12_review.html", t:"12 · 回顾（周度）", d:"描述性统计+样本量标注，不写因果。", tags:"统计 · 规律"},
+      {f:"13_settings.html", t:"13 · 设置", d:"阈值用预设+说明；隐私安全默认。", tags:"设置 · 阈值"},
+      {f:"14_privacy_data.html", t:"14 · 数据与隐私", d:"导出/删除/撤回一键可达，同意可追溯。", tags:"隐私 · 删除"},
+      {f:"15_about.html", t:"15 · 关于与帮助", d:"FAQ 正面回应「为何不推断原因」。", tags:"帮助 · 免责"},
+      {f:"16_empty.html", t:"16 · 空状态", d:"支持性文案；回顾空态明示样本不足。", tags:"空态 · 降级"},
+      {f:"17_system_states.html", t:"17 · 异常与系统状态", d:"权限被收回/服务被杀/省电/离线/错误。", tags:"异常 · 边界"},
+      {f:"18_checklist_ready.html", t:"18 · 待核查清单（有足够记录）", d:"中性低刺激清单，最多 3 条，每条显示时间依据；历史注解标注来源。", tags:"规则提示 · 核对"},
+      {f:"19_checklist_insufficient.html", t:"19 · 待核查清单（数据不足）", d:"缺少时间记录时不猜测，空态 + 一键记录入口。", tags:"规则提示 · 空态"},
+      {f:"20_checklist_off.html", t:"20 · 待核查清单（已关闭）", d:"开关关闭后事件详情仅灰字提示；设置开关默认开。", tags:"规则提示 · 开关"}
+    ];
+
+    var i = 0, viewer = document.getElementById("viewer"), list = document.getElementById("list");
+    var frame = document.getElementById("frame");
+
+    function renderList(){
+      list.innerHTML = "";
+      SCREENS.forEach(function(s, idx){
+        var d = document.createElement("div");
+        d.className = "gal-item" + (idx===i ? " on" : "");
+        d.innerHTML = '<div class="num">' + (idx+1) + '</div><div class="it"><div class="t">' + s.t + '</div><div class="d">' + s.d + '</div></div>';
+        d.onclick = function(){ i = idx; load(); renderList(); };
+        list.appendChild(d);
+      });
+    }
+    function load(){
+      viewer.src = "screens/" + SCREENS[i].f;
+      document.getElementById("mtitle").innerHTML = SCREENS[i].t + "<small>" + SCREENS[i].tags + "</small>";
+      document.getElementById("mdesc").textContent = SCREENS[i].d;
+      var items = list.querySelectorAll(".gal-item");
+      items.forEach(function(x,k){ x.classList.toggle("on", k===i); if(k===i) x.scrollIntoView({block:"nearest"}); });
+    }
+    function scale(){
+      var w = document.querySelector(".gal-main").clientWidth - 48;
+      var h = window.innerHeight - 150;
+      var s = Math.min(1, w/520, h/1000);
+      frame.style.width = (520*s) + "px";
+      frame.style.height = (1000*s) + "px";
+      frame.style.transform = "scale(" + s + ")";
+    }
+    document.getElementById("prev").onclick = function(){ i = (i+SCREENS.length-1)%SCREENS.length; load(); };
+    document.getElementById("next").onclick = function(){ i = (i+1)%SCREENS.length; load(); };
+    document.getElementById("open").onclick = function(){ window.open("screens/"+SCREENS[i].f, "_blank"); };
+    document.addEventListener("keydown", function(e){
+      if(e.key==="ArrowRight"){ i=(i+1)%SCREENS.length; load(); }
+      if(e.key==="ArrowLeft"){ i=(i+SCREENS.length-1)%SCREENS.length; load(); }
+    });
+    window.addEventListener("resize", scale);
+    renderList(); load(); scale();
+  </script>
+</body>
+</html>

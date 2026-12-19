@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>09 事件详情 · 小夜灯（哭声日记）v2</title>
+<link rel="stylesheet" href="../assets/design.css">
+</head>
+<body class="stage">
+  <div class="phone"><div class="phone-screen">
+    <div class="statusbar">
+      <span class="sb-time">22:42</span>
+      <span class="sb-icons"><i data-icon="signal"></i><i data-icon="wifi"></i><i data-icon="battery"></i></span>
+    </div>
+
+    <div class="screen-body">
+      <div class="appbar" style="padding-top:10px">
+        <i class="icon-btn" data-icon="back"></i>
+        <div><div class="title">事件详情</div><div class="sub">22:41 · 1 分 20 秒</div></div>
+        <span class="spacer"></span>
+        <i class="icon-btn" data-icon="dots"></i>
+      </div>
+
+      <div class="card" style="margin-top:8px">
+        <div class="ev-head"><span class="ev-time">22:41 — 22:42</span></div>
+        <div class="ev-meta" style="margin-top:8px"><span class="pill auto">自动检测</span> <span class="pill confirmed">已确认</span></div>
+        <div class="divider"></div>
+        <div class="list" style="border:none;box-shadow:none">
+          <div class="row" style="padding:0;min-height:44px"><div class="li-body"><div class="li-title" style="font-size:14px">「在哭」置信度</div></div><div class="li-value">96%</div></div>
+          <div class="row" style="padding:0;min-height:44px"><div class="li-body"><div class="li-title" style="font-size:14px">峰值强度</div></div><div class="li-value">高</div></div>
+          <div class="row" style="padding:0;min-height:44px"><div class="li-body"><div class="li-title" style="font-size:14px">环境噪声（估计）</div></div><div class="li-value">−48 dBFS</div></div>
+          <div class="row" style="padding:0;min-height:44px"><div class="li-body"><div class="li-title" style="font-size:14px">检测模型版本</div></div><div class="li-value">cnn-52k · v1.2</div></div>
+        </div>
+      </div>
+
+      <div class="checklist">
+        <div class="cl-head">
+          <div class="cl-title">供你核对的检查清单</div>
+          <span class="pill src">来自你的记录</span>
+        </div>
+        <div class="cl-sub">按你记录的时间生成，供你核对，不是对哭声的判断</div>
+        <div class="cl-item">
+          <div class="cl-ic">🍼</div>
+          <div class="cl-body">
+            <div class="cl-name">看看是否需要喂奶</div>
+            <div class="cl-basis">距上次喂奶 2 小时 40 分</div>
+            <div class="cl-hist">来自你的历史记录：近 30 天这个时间段，你 6 次记为「饿」</div>
+          </div>
+        </div>
+        <div class="cl-item">
+          <div class="cl-ic">🧷</div>
+          <div class="cl-body">
+            <div class="cl-name">检查尿布</div>
+            <div class="cl-basis">距上次换尿布 2 小时 05 分</div>
+          </div>
+        </div>
+        <div class="cl-item">
+          <div class="cl-ic">💤</div>
+          <div class="cl-body">
+            <div class="cl-name">安抚一下 / 看看是否困了</div>
+            <div class="cl-basis">距上次醒来 2 小时 30 分</div>
+          </div>
+        </div>
+        <div class="cl-facts">近 1 小时哭闹 2 次 · 近 24 小时 5 次</div>
+        <div class="cl-foot">以上事项按你记录的时间生成，供你核对，不是对哭声的判断，也不是医学建议。如宝宝持续剧烈哭闹、发热、呕吐、精神差、呼吸异常，请及时就医</div>
+      </div>
+
+      <div class="card">
+        <div class="h3">你记录的原因 <span class="pill src">来自你的记录</span></div>
+        <div class="chip-grid">
+          <span class="chip on" style="pointer-events:none"><span class="em">🍼</span>饿</span>
+          <span class="chip" style="pointer-events:none"><span class="em">💤</span>困</span>
+        </div>
+        <div class="caption" style="margin-top:10px">原因来自你自己的记录，可能不准确。本工具不做任何原因推断。</div>
+
+        <div class="divider"></div>
+        <div class="h3">你做了什么 · 结果</div>
+        <div class="body-sm" style="margin-top:8px">🤱 喂奶 → 3 分钟内平静 · 平静用时约 2 分钟</div>
+
+        <div class="divider"></div>
+        <div class="h3">备注</div>
+        <div class="body-sm" style="margin-top:8px">换了一边喂，很快就安静了。</div>
+      </div>
+
+      <div class="ev-actions" style="margin-top:14px">
+        <button class="btn btn-tonal" style="flex:1"><i data-icon="edit"></i>补记 / 修改</button>
+        <button class="btn btn-ghost" style="flex:1;color:var(--danger)">不是哭声</button>
+      </div>
+
+      <div class="disclaimer">如宝宝持续剧烈哭闹、发热、呕吐、精神差、呼吸异常，请及时就医。</div>
+    </div>
+
+    <div class="bottomnav">
+      <div class="nav-item on"><div class="nav-pill"><i data-icon="home"></i></div>首页</div>
+      <div class="nav-item"><div class="nav-pill"><i data-icon="timeline"></i></div>时间线</div>
+      <div class="nav-item"><div class="nav-pill"><i data-icon="review"></i></div>回顾</div>
+      <div class="nav-item"><div class="nav-pill"><i data-icon="settings"></i></div>设置</div>
+    </div>
+  </div></div>
+
+  <p class="stage-note"><b>09 · 事件详情</b> —— 完整字段可追溯；「你记录的原因」明确标注来源，原因永不来自模型。</p>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
