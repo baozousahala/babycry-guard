@@ -38,7 +38,7 @@
 │   ├── gradle/wrapper/                      Gradle Wrapper
 │   └── gradlew / gradlew.bat
 ├── docs/
-│   ├── design/                      产品与设计文档 v2 + 20 稿 HTML 设计原型
+│   ├── design/                      产品与设计文档 v2（PRD、视觉与交互规范等）
 │   ├── engineering/                 工程实现报告
 │   └── README.md                    文档索引
 ├── .gitignore
@@ -87,7 +87,7 @@ export ANDROID_HOME=<Android SDK 目录>
 ## 文档索引
 
 - `docs/README.md` — 文档索引与阅读顺序
-- `docs/design/` — 设计 v2：PRD、视觉与交互规范、设计与工程对接、规则上下文辅助提示设计规范与交付报告，以及 20 稿纯文本 HTML 设计原型
+- `docs/design/` — 设计 v2：PRD、视觉与交互规范、设计与工程对接、规则上下文辅助提示设计规范与交付报告（纯文档；设计阶段的 HTML 原型未随本仓库公开）
 - `docs/engineering/IMPLEMENTATION_REPORT.md` — Android P0 实现报告（已实现页面、规则引擎、通知与安静时段、技术栈偏差、测试结果与未完成项）
 
 ## 产品边界与免责声明
