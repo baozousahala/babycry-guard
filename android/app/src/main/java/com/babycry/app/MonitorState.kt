@@ -10,4 +10,5 @@ object MonitorState {
     @Volatile var dismissCurrent = false
     @Volatile var processedSec = 0.0
     @Volatile var lastError: String? = null
+    @Volatile var detectorState: String = "MONITORING"
 }
