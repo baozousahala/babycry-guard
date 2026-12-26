@@ -66,7 +66,7 @@ object ChecklistCard {
         header.addView(android.view.View(a).apply {
             layoutParams = LinearLayout.LayoutParams(0, 1, 1f)
         })
-        header.addView(Ui.chip(a, a.getString(R.string.checklist_src_pill), R.color.baby_surface_2, R.color.baby_on_surface_dim))
+        header.addView(Ui.sourcePill(a, a.getString(R.string.checklist_src_pill)))
         card.addView(header)
         card.addView(Ui.text(a, a.getString(R.string.checklist_sub), 12f, R.color.baby_on_surface_dim))
         card.addView(Ui.vspace(a, 8))

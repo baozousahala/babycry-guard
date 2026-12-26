@@ -1,31 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Dark / night theme tokens (babycry v2 flagship). Warm charcoal + warm white, no pure white. -->
+<!-- Dark / night theme tokens (babycry v3 "信号哨兵" flagship). Deep space + cyan signal. -->
 <resources>
-    <color name="baby_bg">#0F1116</color>
-    <color name="baby_surface">#191C24</color>
-    <color name="baby_surface_2">#21252E</color>
-    <color name="baby_surface_3">#2A2F39</color>
-    <color name="baby_on_surface">#E7E4DE</color>
-    <color name="baby_on_surface_dim">#A3A1A7</color>
-    <color name="baby_on_surface_faint">#6E6E76</color>
-    <color name="baby_primary">#8FB8D8</color>
-    <color name="baby_on_primary">#0F1B26</color>
-    <color name="baby_primary_soft">#2A4A5E</color>
-    <color name="baby_on_primary_soft">#C4DCEB</color>
-    <color name="baby_secondary">#BBA57E</color>
-    <color name="baby_attention">#E0A45C</color>
-    <color name="baby_attention_soft">#3A2E1E</color>
-    <color name="baby_success">#7FB89A</color>
-    <color name="baby_success_soft">#1E3427</color>
-    <color name="baby_danger">#D98B8B</color>
-    <color name="baby_danger_soft">#3A2321</color>
-    <color name="baby_outline">#34383F</color>
-    <color name="baby_outline_strong">#4A5058</color>
+    <color name="baby_bg">#05070D</color>
+    <color name="baby_bg_deep">#03050A</color>
+    <color name="baby_surface">#0D1528</color>
+    <color name="baby_surface_2">#121C32</color>
+    <color name="baby_surface_3">#1A2942</color>
+    <color name="baby_glass">#8C121C32</color>
+    <color name="baby_glass_strong">#D10D1528</color>
+    <color name="baby_glass_border">#2978AADC</color>
+    <color name="baby_hairline">#2482AAD2</color>
+    <color name="baby_grid">#125A8CBE</color>
+    <color name="baby_on_surface">#E8F1F7</color>
+    <color name="baby_on_surface_dim">#A7BACD</color>
+    <color name="baby_on_surface_faint">#64748B</color>
+    <color name="baby_primary">#2DD4E8</color>
+    <color name="baby_primary_soft">#242DD4E8</color>
+    <color name="baby_cyan_line">#732DD4E8</color>
+    <color name="baby_on_primary">#04131A</color>
+    <color name="baby_on_primary_soft">#C9F5FB</color>
+    <color name="baby_secondary">#8B5CF6</color>
+    <color name="baby_secondary_soft">#298B5CF6</color>
+    <color name="baby_attention">#FF4D6D</color>
+    <color name="baby_attention_soft">#24FF4D6D</color>
+    <color name="baby_red_soft">#24FF4D6D</color>
+    <color name="baby_success">#2DD4E8</color>
+    <color name="baby_success_soft">#242DD4E8</color>
+    <color name="baby_danger">#FF4D6D</color>
+    <color name="baby_danger_soft">#24FF4D6D</color>
+    <color name="baby_standby">#3B6FB5</color>
+    <color name="baby_standby_text">#7E9BC9</color>
+    <color name="baby_outline">#2482AAD2</color>
+    <color name="baby_outline_strong">#2978AADC</color>
 
-    <!-- legacy aliases -->
-    <color name="baby_primary_dark">#2A4A5E</color>
-    <color name="baby_text">#E7E4DE</color>
-    <color name="baby_text_secondary">#A3A1A7</color>
-    <color name="baby_alert">#E0A45C</color>
-    <color name="baby_calm">#7FB89A</color>
+    <!-- legacy aliases kept so old code references still resolve -->
+    <color name="baby_primary_dark">#12707F</color>
+    <color name="baby_text">#E8F1F7</color>
+    <color name="baby_text_secondary">#A7BACD</color>
+    <color name="baby_alert">#FF4D6D</color>
+    <color name="baby_calm">#2DD4E8</color>
 </resources>

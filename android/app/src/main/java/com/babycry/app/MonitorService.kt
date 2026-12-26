@@ -161,6 +161,7 @@ class MonitorService : Service() {
                 for (w in scorer.push(samples)) {
                     val score = m.score(w.window).toDouble()
                     detector.push(w.t, score, w.db)
+                    MonitorState.detectorState = detector.state
                     MonitorState.lastScore = score.toFloat()
                     MonitorState.lastDb = w.db
                     val nowCrying = score >= cfg.threshold && w.db >= cfg.energyGateDb
@@ -186,6 +187,7 @@ class MonitorService : Service() {
         } finally {
             MonitorState.running = false
             MonitorState.crying = false
+            MonitorState.detectorState = "MONITORING"
             capturer?.stop()
             model?.close()
         }
